@@ -5,6 +5,9 @@
 面向 Windows 10 / 希沃一体机的轻量定时拍照工具。程序使用 Windows DirectShow
 相机组件和 .NET Framework 4.8，不需要安装 OpenCV、Python 或浏览器运行时。
 
+概述
+我是一个高三学生，希望完成一个高考冲刺的延时作品给班里的同学，这个软件是拿Deepseek 4.1FL做的
+
 ## 使用
 
 1. 双击 `希沃定时拍照.exe`。
