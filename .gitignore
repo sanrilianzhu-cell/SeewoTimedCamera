@@ -1,0 +1,6 @@
+.tools/
+release/
+tests/bin/
+*.user
+*.suo
+*.tmp

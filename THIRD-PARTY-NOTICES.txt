@@ -1,0 +1,20 @@
+希沃定时拍照 - 第三方软件说明
+================================
+
+DirectShowLib.dll
+----------------
+用途：访问 Windows DirectShow 摄像头与 SampleGrabber 接口。
+作者：Larry Beall
+项目：https://github.com/larrybeall/DirectShowLib
+版本：1.0.0
+许可证：GNU Lesser General Public License, version 2.1 (LGPL-2.1)
+许可证全文：https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+
+本程序未修改 DirectShowLib.dll，仅将其作为独立 DLL 动态加载。用户可以自行替换
+该 DLL。DirectShowLib 与其源代码的权利归原作者及贡献者所有。
+
+获取对应源代码：
+https://github.com/larrybeall/DirectShowLib
+
+本说明不能替代 LGPL-2.1 的正式许可证文本。使用、复制或再发布
+DirectShowLib.dll 前，请阅读上述许可证全文。
